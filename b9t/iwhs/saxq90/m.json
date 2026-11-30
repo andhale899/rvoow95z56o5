@@ -1,0 +1,21 @@
+{
+ "_note": "CV manifest for CV_ATTACH.js. Keys = CV Versions codes (A1, B1, ...) or tailored codes T<ddmmyy>[-n].",
+ "versions": {
+  "A1": {
+   "name": "Pankaj_Andhale_CV_281126.pdf",
+   "path": "b9t/iwhs/saxq90/Pankaj_Andhale_CV_281126.pdf",
+   "size": 113841,
+   "sha256": "4d8e03519b8835b2534ede9a2133b2d5a2b7750da44bea214bcf7cf4c11cded3",
+   "ref": "r281126",
+   "added": "2026-11-30"
+  },
+  "B1": {
+   "name": "Pankaj_Andhale_CV_291126.pdf",
+   "path": "b9t/iwhs/saxq90/Pankaj_Andhale_CV_291126.pdf",
+   "size": 114056,
+   "sha256": "4c5bb1cc049a0da6555a30447086a7d49e785f37e5e8caa80d6f593338be2878",
+   "ref": "r291126",
+   "added": "2026-11-30"
+  }
+ }
+}
